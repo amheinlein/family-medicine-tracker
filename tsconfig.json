@@ -1,7 +1,22 @@
 {
   "extends": "expo/tsconfig.base",
   "compilerOptions": {
+    "target": "ES2020",
+    "module": "ESNext",
+    "lib": ["ES2020", "DOM", "DOM.Iterable"],
+    "jsx": "react-jsx",                
+    "moduleResolution": "Bundler",
+    "allowJs": true,
+    "resolveJsonModule": true,
+    "noEmit": true,
+    "isolatedModules": true,
+    "skipLibCheck": true,
     "strict": true,
+
+    "esModuleInterop": true,           // <-- fixes default import complaints
+    "allowSyntheticDefaultImports": true,
+
+    "types": ["react", "react-native"], // helps VSCode find RN/React types
     "paths": {
       "@/*": [
         "./*"

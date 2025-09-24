@@ -1,0 +1,41 @@
+{
+  "familyMembers": [
+    { "id": "m1", "name": "Andy", "age": 37, "primaryDoctorId": "d1" },
+    { "id": "m2", "name": "Kristen", "age": 37, "primaryDoctorId": "d1" },
+    { "id": "m3", "name": "Eliza", "age": 12, "primaryDoctorId": "d2" },
+    { "id": "m4", "name": "Miles", "age": 10, "primaryDoctorId": "d3" }
+  ],
+  "doctors": [
+    { "id": "d1", "name": "Dr. Jones", "type": "Primary Care", "phone": "555-111-2222" },
+    { "id": "d2", "name": "Dr. Smith", "type": "Psychiatrist" },
+    { "id": "d3", "name": "Dr. Kim",   "type": "Psychiatrist" }
+  ],
+  "pharmacies": [
+    { "id": "p1", "name": "CVS", "phone": "555-333-4444" },
+    { "id": "p2", "name": "Costco" }
+  ],
+  "medications": [
+    {
+      "id": "rx1",
+      "name": "Amoxicillin 30mg (Andy)",
+      "recurring": true,
+      "maxQuantity": 30,
+      "quantityRemaining": 1,
+      "familyMemberId": "m1",
+      "doctorId": "d1",
+      "pharmacyId": "p1",
+      "startDate": "2025-09-20T08:00:00.000Z"
+    },
+    {
+      "id": "rx2",
+      "name": "Amoxicillin 20mg (Kristen)",
+      "recurring": true,
+      "maxQuantity": 30,
+      "quantityRemaining": 2,
+      "familyMemberId": "m2",
+      "doctorId": "d1",
+      "pharmacyId": "p2",
+      "startDate": "2025-09-21T08:00:00.000Z"
+    }
+  ]
+}
